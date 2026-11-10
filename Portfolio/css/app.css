@@ -1,0 +1,49 @@
+h1{
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h5{
+   font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h4{
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.main{
+    text-align: center;
+    align-items: center;
+    border: 1px solid black;
+    margin-bottom: 20px;
+    background-color: #A2DB93;
+}
+
+.photo{
+  margin: 2px;
+}
+
+a{
+  margin-left: 80px;
+  margin-bottom: 80px;
+}
+
+.head{
+  text-align: center;
+    align-items: center;
+    border: 1px solid black;
+    margin-bottom: 20px;
+    background-color: #A2DB93;
+}
+
+
+
+
