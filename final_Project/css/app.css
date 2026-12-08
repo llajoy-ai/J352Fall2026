@@ -1,0 +1,55 @@
+h1{
+     font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.header{
+    text-align:center;
+    background-color: #47B441;
+}
+
+h5{
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;  
+}
+
+p{
+   font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal; 
+}
+
+.graphics{
+    background-color:#47B441;
+}
+
+img{
+    height: 500px;
+    width:auto;
+    
+}
+
+h6{
+    font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal; 
+  text-align:center;
+}
+
+h2{
+   font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal; 
+  text-align:center; 
+}
+
+iframe{
+    margin: 0px 90px 15px 90px;
+}
